@@ -33,7 +33,7 @@ export default function Portofolio() {
             <div id="cardFrontend" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-10 mb-7 px-2 lg:mt-10 lg:gap-8">
                 <div
                     className="hover:scale-103 scale-100 transition-all duration-150 shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] dark:shadow-lg dark:shadow-white/15 rounded-2xl md:rounded-3xl lg:rounded-4xl px-5 py-6 lg:px-7 lg:py-10 h-full">
-                    <img src="./public/project/contoh.jpg" alt="Web Profile" className="rounded-2xl w-full object-cover"/>
+                    <img src="/project/contoh.jpg" alt="Web Profile" className="rounded-2xl w-full object-cover"/>
                     <ul className="flex justify-between font-medium mt-4 dark:text-white mb-3">
                         <li className="tracking-wider">FRONTEND</li>
                         <li className="flex gap-1.5">
@@ -49,7 +49,7 @@ export default function Portofolio() {
 
                 <div
                     className="hover:scale-103 scale-100 transition-all duration-150 shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] dark:shadow-lg dark:shadow-white/15 rounded-2xl md:rounded-3xl lg:rounded-4xl px-5 py-6 lg:px-7 lg:py-10 h-full">
-                    <img src="./public/project/contoh.jpg" alt="Web Profile" className="rounded-2xl w-full object-cover"/>
+                    <img src="/project/contoh.jpg" alt="Web Profile" className="rounded-2xl w-full object-cover"/>
                     <ul className="flex justify-between font-medium mt-4 dark:text-white mb-3">
                         <li className="tracking-wider">FRONTEND</li>
                         <li className="flex gap-1.5">
@@ -65,7 +65,7 @@ export default function Portofolio() {
 
                 <div
                     className="hover:scale-103 scale-100 transition-all duration-150 shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] dark:shadow-lg dark:shadow-white/15 rounded-2xl md:rounded-3xl lg:rounded-4xl px-5 py-6 lg:px-7 lg:py-10 h-full">
-                    <img src="./public/project/contoh.jpg" alt="Web Profile" className="rounded-2xl w-full object-cover"/>
+                    <img src="/project/contoh.jpg" alt="Web Profile" className="rounded-2xl w-full object-cover"/>
                     <ul className="flex justify-between font-medium mt-4 dark:text-white mb-3">
                         <li className="tracking-wider">FRONTEND</li>
                         <li className="flex gap-1.5">
@@ -84,7 +84,7 @@ export default function Portofolio() {
             <div id="cardWebDev" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-10 mb-7 px-2 lg:mt-10 lg:gap-8">
                 <div
                     className="hover:scale-103 scale-100 transition-all duration-150 shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] dark:shadow-lg dark:shadow-white/15 rounded-2xl md:rounded-3xl lg:rounded-4xl px-5 py-6 lg:px-7 lg:py-10 h-full">
-                    <img src="./public/project/Stock Flow.png" alt="Web Profile" className="rounded-2xl w-full object-cover"/>
+                    <img src="/project/Stock Flow.png" alt="Web Profile" className="rounded-2xl w-full object-cover"/>
                     <ul className="flex justify-between font-medium mt-4 dark:text-white mb-3">
                         <li className="tracking-wide text-xl font-semibold">StockFlow</li>
                         <li className="flex gap-1.5">
@@ -100,7 +100,7 @@ export default function Portofolio() {
 
                 <div
                     className="hover:scale-103 scale-100 transition-all duration-150 shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] dark:shadow-lg dark:shadow-white/15 rounded-2xl md:rounded-3xl lg:rounded-4xl px-5 py-6 lg:px-7 lg:py-10 h-full">
-                    <img src="./public/project/Catatan Pengeluaran.png" alt="Web Profile" className="rounded-2xl w-full object-cover"/>
+                    <img src="/project/Catatan Pengeluaran.png" alt="Web Profile" className="rounded-2xl w-full object-cover"/>
                     <ul className="flex justify-between font-medium mt-4 dark:text-white mb-3">
                         <li className="tracking-wider text-xl font-semibold">Catatan Pengeluaran</li>
                         <li className="flex gap-1.5">
@@ -116,7 +116,7 @@ export default function Portofolio() {
 
                 <div
                     className="hover:scale-103 scale-100 transition-all duration-150 shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] dark:shadow-lg dark:shadow-white/15 rounded-2xl md:rounded-3xl lg:rounded-4xl px-5 py-6 lg:px-7 lg:py-10 h-full">
-                    <img src="./public/project/contoh.jpg" alt="Web Profile" className="rounded-2xl w-full object-cover"/>
+                    <img src="/project/contoh.jpg" alt="Web Profile" className="rounded-2xl w-full object-cover"/>
                     <ul className="flex justify-between font-medium mt-4 dark:text-white mb-3">
                         <li className="tracking-wider">WEB DEV</li>
                         <li className="flex gap-1.5">
@@ -135,7 +135,7 @@ export default function Portofolio() {
             <div id="cardSysAdm" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-10 mb-7 px-2 lg:mt-10 lg:gap-8">
                 <div
                     className="hover:scale-103 scale-100 transition-all duration-150 shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] dark:shadow-lg dark:shadow-white/15 rounded-2xl md:rounded-3xl lg:rounded-4xl px-5 py-6 lg:px-7 lg:py-10 h-full">
-                    <img src="./public/project/contoh.jpg" alt="Web Profile" className="rounded-2xl w-full object-cover"/>
+                    <img src="/project/contoh.jpg" alt="Web Profile" className="rounded-2xl w-full object-cover"/>
                     <ul className="flex justify-between font-medium mt-4 dark:text-white mb-3">
                         <li className="tracking-wider">SYSTEM ADM</li>
                         <li className="flex gap-1.5">
@@ -151,7 +151,7 @@ export default function Portofolio() {
 
                 <div
                     className="hover:scale-103 scale-100 transition-all duration-150 shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] dark:shadow-lg dark:shadow-white/15 rounded-2xl md:rounded-3xl lg:rounded-4xl px-5 py-6 lg:px-7 lg:py-10 h-full">
-                    <img src="./public/project/contoh.jpg" alt="Web Profile" className="rounded-2xl w-full object-cover"/>
+                    <img src="/contoh.jpg" alt="Web Profile" className="rounded-2xl w-full object-cover"/>
                     <ul className="flex justify-between font-medium mt-4 dark:text-white mb-3">
                         <li className="tracking-wider">SYSTEM ADM</li>
                         <li className="flex gap-1.5">
@@ -167,7 +167,7 @@ export default function Portofolio() {
 
                 <div
                     className="hover:scale-103 scale-100 transition-all duration-150 shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] dark:shadow-lg dark:shadow-white/15 rounded-2xl md:rounded-3xl lg:rounded-4xl px-5 py-6 lg:px-7 lg:py-10 h-full">
-                    <img src="./public/project/contoh.jpg" alt="Web Profile" className="rounded-2xl w-full object-cover"/>
+                    <img src="/project/contoh.jpg" alt="Web Profile" className="rounded-2xl w-full object-cover"/>
                     <ul className="flex justify-between font-medium mt-4 dark:text-white mb-3">
                         <li className="tracking-wider">SYSTEM ADMN</li>
                         <li className="flex gap-1.5">

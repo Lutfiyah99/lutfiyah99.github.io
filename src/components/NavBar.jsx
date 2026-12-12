@@ -24,7 +24,7 @@ export default function NavBar() {
         <header className="fixed top-0 left-0 w-full z-50">
             <div className="flex justify-between items-center py-2 px-4 md:px-6 lg:py-2 lg:px-10 bg-gray-100 dark:bg-black dark:border-b dark:border-white/15 dark:shadow-[0_8px_20px_-4px_rgba(255,255,255,0.08)] shadow-md">
                 <div>
-                    <img src="./public/profile.png" alt="Photo Profile" className="object-cover w-14 h-14 lg:w-20 lg:h-20 rounded-full" />
+                    <img src="/profile.png" alt="Photo Profile" className="object-cover w-14 h-14 lg:w-20 lg:h-20 rounded-full" />
                 </div>
 
                 <button type="button" onClick={() => setBukaToggle(!bukaToggle)} className="lg:hidden p-2 text-gray-600 dark:text-gray-400 cursor-pointer">{!bukaToggle? <span>☰</span> : <span>✕</span> }</button>

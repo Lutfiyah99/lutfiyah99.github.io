@@ -14,9 +14,9 @@ export default function Features() {
                                     {/* GAMBAR */}
                                     <div
                                         className="overflow-hidden relative w-18  h-18 md:w-24 md:h-24 block rounded-xl md:rounded-2xl transition-all duration-300 group-hover:-translate-y-2">
-                                        <img src="./public/frontendpink.jpg" alt="Frontend"
+                                        <img src="/frontendpink.jpg" alt="Frontend"
                                             className="w-full h-full object-cover group-hover:opacity-0 transition-opacity duration-300"/>
-                                        <img src="./public/frontend3-removebg.png" alt="Hover"
+                                        <img src="/frontend3-removebg.png" alt="Hover"
                                             className="absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-300 group-hover:opacity-100"/>
                                     </div>
 
@@ -55,9 +55,9 @@ export default function Features() {
                                     {/* GAMBAR */}
                                     <div
                                         className="overflow-hidden relative w-18  h-18 md:w-24 md:h-24 block rounded-xl md:rounded-2xl transition-all duration-300 group-hover:-translate-y-2">
-                                        <img src="./public/webdevpink.jpg" alt="Web Development"
+                                        <img src="/webdevpink.jpg" alt="Web Development"
                                             className="w-full h-full object-cover group-hover:opacity-0 transition-opacity duration-300"/>
-                                        <img src="./public/webdev3-removebg.png" alt="Hover"
+                                        <img src="/webdev3-removebg.png" alt="Hover"
                                             className="absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-300 group-hover:opacity-100"/>
                                     </div>
 
@@ -97,9 +97,9 @@ export default function Features() {
                                     {/* GAMBAR */}
                                     <div
                                         className="overflow-hidden relative w-18  h-18 md:w-24 md:h-24 block rounded-xl md:rounded-2xl transition-all duration-300 group-hover:-translate-y-2">
-                                        <img src="./public/networkpink.jpg" alt="System Administrator"
+                                        <img src="/networkpink.jpg" alt="System Administrator"
                                             className="w-full h-full object-cover group-hover:opacity-0 transition-opacity duration-300"/>
-                                        <img src="./public/network3-removebg.png" alt="Hover"
+                                        <img src="/network3-removebg.png" alt="Hover"
                                             className="absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-300 group-hover:opacity-100"/>
                                     </div>
 

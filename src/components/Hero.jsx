@@ -166,7 +166,7 @@ export default function Hero() {
                     <div
                         className="absolute inset-x-2 inset-y-6 shadow-[0_15px_35px_rgba(0,0,0,0.18),0_0_25px_rgba(236,72,153,0.4)] dark:border dark:border-pink-500/30 dark:shadow-[0_0_35px_10px_rgba(244,114,182,0.5)] bg-pink-300 dark:bg-zinc-900 rounded-full">
                     </div>
-                    <img src="./public/home.png" alt="Photo Full Body"
+                    <img src="/home.png" alt="Photo Full Body"
                         className="relative z-10 w-full h-auto object-cover px-2 py-4 mt-1 lg:px-6 rounded-[15%]"/>
                 </div>
 

@@ -186,7 +186,7 @@ export default function Resume() {
                 <div id="cardCertification" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-10 mb-7 px-2 lg:mt-10 lg:gap-8">
                     <div
                         className="p-4 flex flex-col hover:scale-103 scale-100 transition-all duration-150 shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] dark:shadow-lg dark:shadow-white/15 rounded-2xl md:rounded-3xl lg:rounded-4xl h-full">
-                        <img src="./public/certifications/js2.png" alt="Web Profile" className="rounded-2xl w-full h-[55%] object-cover"/>
+                        <img src="/certifications/js2.png" alt="Web Profile" className="rounded-2xl w-full h-[55%] object-cover"/>
                         <ul className="dark:text-white px-4 py-5 flex flex-col gap-2.5">
                             <li className="tracking-wide font-semibold text-md md:text-lg">JavaScript Essentials 2</li>
                             <li className="dark:text-white text-gray-500 text-base md:text-md">by Cisco Networking Academy in collaboration with the JS Institute.</li>
@@ -202,7 +202,7 @@ export default function Resume() {
 
                     <div
                         className="p-4 flex flex-col hover:scale-103 scale-100 transition-all duration-150 shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] dark:shadow-lg dark:shadow-white/15 rounded-2xl md:rounded-3xl lg:rounded-4xl h-full">
-                        <img src="./public/certifications/linux.png" alt="Web Profile" className="rounded-2xl w-full h-[55%] object-cover"/>
+                        <img src="/certifications/linux.png" alt="Web Profile" className="rounded-2xl w-full h-[55%] object-cover"/>
                         <ul className="dark:text-white px-4 py-5 flex flex-col gap-2.5">
                             <li className="tracking-wide font-semibold  text-md md:text-lg">Linux Fundamentals</li>
                             <li className="dark:text-white text-gray-500 text-base md:text-md">by Aguna Course.</li>
@@ -218,7 +218,7 @@ export default function Resume() {
 
                     <div
                         className="p-4 flex flex-col hover:scale-103 scale-100 transition-all duration-150 shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] dark:shadow-lg dark:shadow-white/15 rounded-2xl md:rounded-3xl lg:rounded-4xl h-full">
-                        <img src="./public/certifications/js1.png" alt="Web Profile" className="rounded-2xl w-full h-[55%] object-cover"/>
+                        <img src="/certifications/js1.png" alt="Web Profile" className="rounded-2xl w-full h-[55%] object-cover"/>
                         <ul className="dark:text-white px-4 py-5 flex flex-col gap-2.5">
                             <li className="tracking-wide font-semibold text-md md:text-lg">JavaScript Essentials 1</li>
                             <li className="dark:text-white text-gray-500  text-md md:text-lg">by Cisco Networking Academy in collaboration with the JS Institute.</li>
@@ -234,7 +234,7 @@ export default function Resume() {
 
                     <div
                         className="p-4 flex flex-col hover:scale-103 scale-100 transition-all duration-150 shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] dark:shadow-lg dark:shadow-white/15 rounded-2xl md:rounded-3xl lg:rounded-4xl h-full">
-                        <img src="./public/certifications/pythonDicoding.png" alt="Web Profile" className="rounded-2xl w-full h-[55%] object-cover"/>
+                        <img src="/certifications/pythonDicoding.png" alt="Web Profile" className="rounded-2xl w-full h-[55%] object-cover"/>
                         <ul className="dark:text-white px-4 py-5 flex flex-col gap-2.5">
                             <li className="tracking-wide font-semibold  text-md md:text-lg">Start Progamming with Python</li>
                             <li className="dark:text-white text-gray-500 text-base md:text-md">by Dicoding Indonesia.</li>
@@ -250,7 +250,7 @@ export default function Resume() {
 
                     <div
                         className="p-4 flex flex-col hover:scale-103 scale-100 transition-all duration-150 shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] dark:shadow-lg dark:shadow-white/15 rounded-2xl md:rounded-3xl lg:rounded-4xl h-full">
-                        <img src="./public/certifications/python.png" alt="Web Profile" className="rounded-2xl w-full h-[55%] object-cover"/>
+                        <img src="/certifications/python.png" alt="Web Profile" className="rounded-2xl w-full h-[55%] object-cover"/>
                         <ul className="dark:text-white px-4 py-5 flex flex-col gap-2.5">
                             <li className="tracking-wide font-semibold text-md md:text-lg">Python Essentials 1</li>
                             <li className="dark:text-white text-gray-500 text-base md:text-md">by Cisco Networking Academy in collaboration with the Python Institute.</li>
@@ -266,7 +266,7 @@ export default function Resume() {
 
                     <div
                         className="p-4 flex flex-col hover:scale-103 scale-100 transition-all duration-150 shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] dark:shadow-lg dark:shadow-white/15 rounded-2xl md:rounded-3xl lg:rounded-4xl h-full">
-                        <img src="./public/certifications/aiAsean.png" alt="Web Profile" className="rounded-2xl w-full h-[55%] object-cover"/>
+                        <img src="/certifications/aiAsean.png" alt="Web Profile" className="rounded-2xl w-full h-[55%] object-cover"/>
                         <ul className="dark:text-white px-4 py-5 flex flex-col gap-2.5">
                             <li className="tracking-wide font-semibold text-md md:text-lg">AI Learning</li>
                             <li className="dark:text-white text-gray-500 text-base md:text-md">by ASEAN Fundation.</li>
