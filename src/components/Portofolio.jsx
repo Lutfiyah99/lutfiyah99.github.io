@@ -3,7 +3,7 @@ import front1 from "../project/contoh.jpg";
 import webdev1 from "../project/catatan-pengeluaran.png";
 import webdev2 from "../project/stock-flow.png";
 import webdev3 from "../project/ruang-kayu.png";
-import sysadmin1 from "../project/contoh.jpg";
+// import sysadmin1 from "../project/contoh.jpg";
 import { Dot } from "lucide-react";
 
 export default function Portofolio() {
@@ -68,35 +68,35 @@ export default function Portofolio() {
                 desc: "Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet."
             },
         ],
-        cardSysAdm: [
-            {
-                id: 1,
-                name: "Linux Server Debian 13",
-                image: sysadmin1,
-                tech1: "Linux",
-                tech2: "Debian",
-                like: "999+",
-                desc: "Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet."
-            },
-            {
-                id: 2,
-                name: "Windows Server",
-                image: sysadmin1,
-                tech1: "Linux",
-                tech2: "Ubuntu",
-                like: "999+",
-                desc: "Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet."
-            },
-            {
-                id: 3,
-                name: "Cisco Paket Tracer",
-                image: sysadmin1,
-                tech1: "Windows",
-                tech2: "Win11",
-                like: "999+",
-                desc: "Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet."
-            },
-        ]
+        // cardSysAdm: [
+        //     {
+        //         id: 1,
+        //         name: "Linux Server Debian 13",
+        //         image: sysadmin1,
+        //         tech1: "Linux",
+        //         tech2: "Debian",
+        //         like: "999+",
+        //         desc: "Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet."
+        //     },
+        //     {
+        //         id: 2,
+        //         name: "Windows Server",
+        //         image: sysadmin1,
+        //         tech1: "Linux",
+        //         tech2: "Ubuntu",
+        //         like: "999+",
+        //         desc: "Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet."
+        //     },
+        //     {
+        //         id: 3,
+        //         name: "Cisco Paket Tracer",
+        //         image: sysadmin1,
+        //         tech1: "Windows",
+        //         tech2: "Win11",
+        //         like: "999+",
+        //         desc: "Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet."
+        //     },
+        // ]
     }
 
     return (
@@ -116,11 +116,11 @@ export default function Portofolio() {
                         className={`${portoCard === 'cardWebDev' ? "hover:text-white text-white hover:-translate-y-0.5 transition-all bg-pink-400  dark:shadow-pink-500/10" : "dark:text-white dark:shadow-pink-500/10" } hover:text-pink-400  shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] py-1 px-3 md:p-2.5 text-xs md:text-base rounded-lg md:rounded-2xl flex cursor-pointer`}
                     >Web Dev<span className="hidden md:block">eloper</span></button>
                 </li>
-                <li>
+                {/* <li>
                     <button onClick={() => setPortoCard('cardSysAdm')} 
                         className={`${portoCard === 'cardSysAdm' ? "hover:text-white text-white hover:-translate-y-0.5 transition-all bg-pink-400 dark:shadow-pink-500/10" : "dark:text-white dark:shadow-pink-500/10" } hover:text-pink-400  shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] py-1 px-3 md:p-2.5 text-xs md:text-base rounded-lg md:rounded-2xl cursor-pointer`}
                     ><span className="block md:hidden">Sys Admin</span><span className="hidden md:block">System Administrator</span></button>
-                </li>
+                </li> */}
             </ul>
 
             {/* Card portofolio */}

@@ -113,7 +113,7 @@ export default function Contact() {
                             </li>
                             <li className="hidden md:flex flex-col w-full gap-1 md:gap-3">
                                 <label for="nomor" className="tracking-widest text-gray-600">PHONE NUMBER</label>
-                                <input type="tel" name="nomor" id="nomor" required
+                                <input type="tel" name="nomor" id="nomor"
                                     className="focus:outline-2 w-full focus:outline-pink-100 bg-[#ECF0F3] md:bg-white border-none border-[#e2e8f0] shadow-[inset_2px_2px_5px_rgba(0,0,0,0.03)] rounded-lg md:rounded-xl p-1 md:p-4"/>
                             </li>
                         </ul>
@@ -126,7 +126,7 @@ export default function Contact() {
                             <li className="flex flex-col w-full mt-2.5 gap-1 md:gap-3 text-extra-xs md:text-sm">
                                 <label for="pesan" className="tracking-widest text-gray-600">YOUR MESSAGE</label>
                                 <textarea name="pesan" id="pesan" rows="4" required
-                                    className="custom-scrollbar resize-none focus:outline-2 focus:outline-pink-100 bg-[#ECF0F3] md:bg-white border-none border-[#e2e8f0] shadow-[inset_2px_2px_5px_rgba(0,0,0,0.03)] rounded-lg md:rounded-xl p-1 md:p-4 resize-y"></textarea>
+                                    className="custom-scrollbar resize-none focus:outline-2 focus:outline-pink-100 bg-[#ECF0F3] md:bg-white border-none border-[#e2e8f0] shadow-[inset_2px_2px_5px_rgba(0,0,0,0.03)] rounded-lg md:rounded-xl p-1 md:p-4"></textarea>
                             </li>
                             <li><button type="submit" 
                                     className="bg-pink-400 text-white text-extra-xs md:text-base p-1.5 md:p-5 mt-4 lg:mt-10 w-full font-semibold rounded-xl md:rounded-2xl tracking-wider hover:cursor-pointer active:cursor-progress">

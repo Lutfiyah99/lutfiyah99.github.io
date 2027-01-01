@@ -28,7 +28,7 @@ export default function NavBar() {
                     <img src="/profile.png" alt="Photo Profile" className="object-cover w-11 h-11 lg:w-16 lg:h-16 rounded-full" />
                 </div>
 
-                <button type="button" onClick={() => setBukaToggle(!bukaToggle)} className="lg:hidden p-2 text-gray-600 dark:text-gray-400 cursor-pointer">{!bukaToggle? <span>☰</span> : <span>✕</span> }</button>
+                <button type="button" onClick={() => setBukaToggle(!bukaToggle)} className="lg:hidden p-2 text-2xl text-gray-600 dark:text-gray-400 cursor-pointer">{!bukaToggle? <span>☰</span> : <span>✕</span> }</button>
 
                 <div className={`${bukaToggle? 'block': 'hidden'} absolute top-full left-0 w-full bg-gray-100 dark:bg-black shadow-md dark:shadow-amber-50 lg:static lg:block lg:w-auto lg:bg-transparent lg:shadow-none`}>
                     <nav>
