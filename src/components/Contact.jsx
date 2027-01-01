@@ -33,28 +33,28 @@ export default function Contact() {
     
     return (
         <section id="contact" className="-scroll-mt-28">
-            <div className="px-3.5 pt-16 pb-5 lg:pt-20">
-                <p className="text-base lg:text-xl text-center pt-3 tracking-wider dark:text-white">CONTACT</p>
-                <h2 className="text-3xl md:text-5xl xl:text-6xl font-bold text-center text-pink-400 m-2">Contact With
+            <div className="md:px-3.5 pt-5 pb-5 lg:pt-20">
+                <p className="hidden md:block md:text-lg text-center pt-3 tracking-wider dark:text-white">CONTACT</p>
+                <h2 className="hidden md:block md:text-5xl xl:text-6xl font-bold text-center text-pink-400 m-2">Contact With
                     Me</h2>
 
                 {/* 2 CARD HORIZONTAL */}
-                <div className="flex flex-col lg:flex-row gap-8 mt-5 lg:mt-10 p-5 md:p-10">
+                <div className="flex flex-col lg:flex-row md:gap-8 lg:mt-0 md:p-10">
 
-                    {/* Card info */}
+                    {/* Card info di md & lg */}
                     <div
-                        className="dark:shadow-[0_0_20px_3px_rgba(244,114,182,0.70)] block w-full lg:w-[45%] bg-[#ECF0F3] shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] rounded-3xl py-5 px-4 lg:p-10">
-                        <h3 className="text-xl lg:text-3xl font-extrabold mt-2 lg:mt-8">Lutfiyah Ramadhani</h3>
-                        <h4 className="text-lg lg:text-xl mt-3 tracking-widest text-pink-300">Frontend and Web Developer</h4>
-                        <p className="text-base lg:text-lg mt-5 lg:mt-8 mb-6 lg:mb-10">I am available for freelance work.
+                        className="hidden md:block dark:shadow-[0_0_20px_3px_rgba(244,114,182,0.70)] block w-full lg:w-[45%] bg-[#ECF0F3] shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] rounded-3xl py-5 px-4 lg:p-10">
+                        <h3 className="text-xl lg:text-2xl font-extrabold mt-2 lg:mt-8">Lutfiyah Ramadhani</h3>
+                        <h4 className="text-lg lg:text-xl mt-2 tracking-widest text-pink-300">Frontend and Web Developer</h4>
+                        <p className="text-base lg:text-base my-7">I am available for freelance work.
                             Connect with me via and call
                             in to
                             my account.</p>
-                        <ul className="text-base lg:text-lg mb-8 lg:mb-20 wrap-break-words">
+                        <ul className="text-base lg:text-base mb-20 wrap-break-words">
                             <li>Phone: +6285 6421 8965</li>
                             <li>Email: lutfyy@gmail.com</li>
                         </ul>
-                        <span className="text-base lg:text-xl tracking-widest">
+                        <span className="text-base lg:text-base tracking-widest">
                             FIND WITH ME
                         </span>
                         <div className="flex flex-wrap items-center gap-3 sm:gap-4 mt-1 md:mt-4">
@@ -101,35 +101,35 @@ export default function Contact() {
 
                     {/* <!-- Card form --> */}
                     <form onSubmit={handleSubmit}
-                        className="dark:shadow-[0_0_20px_3px_rgba(244,114,182,0.70)] block w-full lg:w-[55%] bg-[#ECF0F3] shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] rounded-3xl p-5 lg:p-10 lg:pt-15">
+                        className="md:dark:shadow-[0_0_20px_3px_rgba(244,114,182,0.70)] block w-full lg:w-[55%] bg-white border-2 md:border-0 border-pink-400/50 md:bg-[#ECF0F3] shadow-lg md:shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] rounded-xl md:rounded-3xl p-3 lg:p-10">
 
                         <input type="hidden" name="access_key" value="e607a06e-1948-453a-bf90-a3e5b07499e8"/>
 
-                        <ul className="flex flex-col md:flex-row w-full gap-5">
-                            <li className="flex flex-col w-full gap-3">
+                        <ul className="flex flex-col md:flex-row w-full gap-3 md:gap-5 text-extra-xs md:text-sm">
+                            <li className="flex flex-col w-full gap-1 md:gap-3">
                                 <label for="nama" className="tracking-widest text-gray-600">YOUR NAME</label>
                                 <input type="text" name="nama" id="nama" required
-                                    className="focus:outline-2 w-full focus:outline-pink-300 bg-white border-none border-[#e2e8f0] shadow-[inset_2px_2px_5px_rgba(0,0,0,0.03)] rounded-xl p-2 md:p-4"/>
+                                    className="focus:outline-2 w-full focus:outline-pink-300 bg-[#ECF0F3] md:bg-white border-none border-[#e2e8f0] shadow-[inset_2px_2px_5px_rgba(0,0,0,0.03)] rounded-lg md:rounded-xl p-1 md:p-4"/>
                             </li>
-                            <li className="flex flex-col w-full gap-3">
+                            <li className="hidden md:flex flex-col w-full gap-1 md:gap-3">
                                 <label for="nomor" className="tracking-widest text-gray-600">PHONE NUMBER</label>
                                 <input type="tel" name="nomor" id="nomor" required
-                                    className="focus:outline-2 w-full focus:outline-pink-300 bg-white border-none border-[#e2e8f0] shadow-[inset_2px_2px_5px_rgba(0,0,0,0.03)] rounded-xl p-2 md:p-4"/>
+                                    className="focus:outline-2 w-full focus:outline-pink-100 bg-[#ECF0F3] md:bg-white border-none border-[#e2e8f0] shadow-[inset_2px_2px_5px_rgba(0,0,0,0.03)] rounded-lg md:rounded-xl p-1 md:p-4"/>
                             </li>
                         </ul>
                         <ul>
-                            <li className="flex flex-col w-full mt-2.5 gap-3">
+                            <li className="flex flex-col w-full mt-2.5 gap-1 md:gap-3 text-extra-xs md:text-sm">
                                 <label for="email" className="tracking-widest text-gray-600">EMAIL</label>
                                 <input type="email" name="email" id="email" required autocomplete="email"
-                                    className="focus:outline-2 focus:outline-pink-300 bg-white border-none border-[#e2e8f0] shadow-[inset_2px_2px_5px_rgba(0,0,0,0.03)] rounded-xl p-2 md:p-4"/>
+                                    className="focus:outline-2 focus:outline-pink-100 bg-[#ECF0F3] md:bg-white border-none border-[#e2e8f0] shadow-[inset_2px_2px_5px_rgba(0,0,0,0.03)] rounded-lg md:rounded-xl p-1 md:p-4"/>
                             </li>
-                            <li className="flex flex-col w-full mt-2.5 gap-3">
+                            <li className="flex flex-col w-full mt-2.5 gap-1 md:gap-3 text-extra-xs md:text-sm">
                                 <label for="pesan" className="tracking-widest text-gray-600">YOUR MESSAGE</label>
                                 <textarea name="pesan" id="pesan" rows="4" required
-                                    className="custom-scrollbar focus:outline-2 focus:outline-pink-300 bg-white border-none border-[#e2e8f0] shadow-[inset_2px_2px_5px_rgba(0,0,0,0.03)] rounded-xl p-2 md:p-4 resize-y"></textarea>
+                                    className="custom-scrollbar resize-none focus:outline-2 focus:outline-pink-100 bg-[#ECF0F3] md:bg-white border-none border-[#e2e8f0] shadow-[inset_2px_2px_5px_rgba(0,0,0,0.03)] rounded-lg md:rounded-xl p-1 md:p-4 resize-y"></textarea>
                             </li>
                             <li><button type="submit" 
-                                    className="bg-pink-400 text-white text-base lg:text-xl p-2 md:p-5 lg:p-7 mt-6 lg:mt-10 w-full font-semibold rounded-xl md:rounded-2xl tracking-wider hover:cursor-pointer active:cursor-progress">
+                                    className="bg-pink-400 text-white text-extra-xs md:text-base p-1.5 md:p-5 mt-4 lg:mt-10 w-full font-semibold rounded-xl md:rounded-2xl tracking-wider hover:cursor-pointer active:cursor-progress">
                                         {kirim ? 'SENDING...' : 'SEND MESSAGE'}
                                     </button>
                             </li>

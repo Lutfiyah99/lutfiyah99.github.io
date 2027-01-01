@@ -1,76 +1,103 @@
 import { useState } from "react";
+import cert1  from "../certifications/js2.png";
+import cert2 from "../certifications/python1.png";
+import cert3 from "../certifications/aiAsean.png";
+import { SquareArrowUpRightExit } from "lucide-react";
 
 export default function Resume() {
     const [resumeCard, setResumeCard] = useState('cardEducation');
 
+    const cards = {
+        cardEducation: [
+            {
+                id: 1,
+                name: "Networking and Computer Engineering",
+                nilai: "89,9",
+                tempat: "SMK Negeri 1 Mondokan (2025 - Now)",
+                penjelasan: "IT background specializing in network infrastructure development, computer systems design, and performance optimization."
+            },
+            {
+                id: 2,
+                name: "Frontend & Web Developer",
+                nilai: "80,5",
+                tempat: "SMK Negeri 1 Mondokan (2025 - Now)",
+                penjelasan: "IT background with a focus on frontend development, web architecture, responsive design, and user-centered experiences."
+            },
+        ],
+        cardCertification: [
+            {
+                id: 1,
+                name: "JavaScript Essentials 2",
+                by: "by Cisco Networking Academy in collaboration with the JS Institute.",
+                image: cert1,
+            },
+            {
+                id: 2,
+                name: "Python Essentials 1",
+                by: "by Cisco Networking Academy in collaboration with the Python Institute.",
+                image: cert2,
+            },
+            {
+                id: 3,
+                name: "AI Learning",
+                by: "by ASEAN Fundation.",
+                image: cert3,
+            }
+        ]
+    }
+
     return (
-        <section id="resume" className="scroll-mt-20 py-4 md:py-7 px-4 mb-1.5 md:mb-0 md:px-10">
-            <p className="text-base lg:text-xl text-center pt-3  md:pt-5 tracking-wider dark:text-white">EXPERIENCE</p>
-            <h2 className="text-4xl md:text-5xl xl:text-6xl font-bold text-center text-pink-400 mb-3 mt-1 md:m-4">My Resume</h2>
-            <ul className="flex flex-wrap justify-center items-center gap-3 lg:gap-4 mt-3 lg:mt-6">
+        <section id="resume" className="scroll-mt-20 py-6 md:pt-15 md:py-7 px-4 md:px-10">
+            <p className="hidden md:block text-base lg:text-lg text-center pt-3 md:pt-5 tracking-wider dark:text-white">EXPERIENCE</p>
+            <h2 className="text-base md:text-5xl xl:text-6xl font-semibold md:font-bold text-left md:text-center md:text-pink-400 dark:text-white mb-1 mt-1 md:m-4">My Resume</h2>
+            <ul className="flex flex-wrap justify-center items-center gap-3 lg:gap-4 mt-0 lg:mt-6">
                 <li>
                     <button onClick={() => setResumeCard('cardEducation')} 
-                    className={`${resumeCard === 'cardEducation' ? "hover:text-white text-white hover:-translate-y-0.5 transition-all bg-linear-to-r from-pink-400 to-pink-200  dark:shadow-pink-500/10" : "dark:text-white dark:shadow-pink-500/10" } hover:text-pink-400  shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] p-3 text-sm md:text-base rounded-lg cursor-pointer`}
+                    className={`${resumeCard === 'cardEducation' ? "text-pink-500 hover:-translate-y-0.5 transition-all border-b-2 p-2 border-pink-400" : "dark:text-white border-b-2 py-2 px-0.5 hover:border-pink-400 border-gray-200" } hover:text-pink-400 text-sm md:text-base cursor-pointer`}
                     >Education</button>
                 </li>
                 <li>
                     <button onClick={() => setResumeCard('cardSkills')} 
-                    className={`${resumeCard === 'cardSkills' ? "hover:text-white text-white hover:-translate-y-0.5 transition-all bg-linear-to-r from-pink-400 to-pink-200  dark:shadow-pink-500/10" : "dark:text-white dark:shadow-pink-500/10" } hover:text-pink-400  shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] p-3 text-sm md:text-base rounded-lg cursor-pointer`}
+                    className={`${resumeCard === 'cardSkills' ? "text-pink-500 hover:-translate-y-0.5 transition-all border-b-2 p-2 border-pink-400" : "dark:text-white border-b-2 py-2 px-0.5 hover:border-pink-400 border-gray-200" } hidden md:block hover:text-pink-400 text-sm md:text-base cursor-pointer`}
                     >Skills</button>
                 </li>
                 <li>
                     <button onClick={() => setResumeCard('cardCertification')} 
-                    className={`${resumeCard === 'cardCertification' ? "hover:text-white text-white hover:-translate-y-0.5 transition-all bg-linear-to-r from-pink-400 to-pink-200  dark:shadow-pink-500/10" : "dark:text-white dark:shadow-pink-500/10" } hover:text-pink-400  shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] p-3 text-sm md:text-base rounded-lg cursor-pointer`}
+                    className={`${resumeCard === 'cardCertification' ? "text-pink-500 hover:-translate-y-0.5 transition-all border-b-2 p-2 border-pink-400" : "dark:text-white border-b-2 py-2 px-0.5 hover:border-pink-400 border-gray-200" } hover:text-pink-400 text-sm md:text-base cursor-pointer`}
                     >Certification</button>
                 </li>
             </ul>
 
+            {/* Card education */}
             {resumeCard === 'cardEducation' && (
-                <div id="cardEducation" className="relative ml-2 mt-7 lg:ml-5 lg:mt-10 border-l-2 border-black dark:border-gray-400 pl-8.75">
-                    {/* Item 1 */}
-                    <div className="relative mb-7.5">
-                        <span
-                            className="absolute -left-10.5 top-6.25 z-10 h-3 w-3 rounded-full border-[3px] border-white bg-pink-500 ring-2 ring-pink-500 transition-all duration-300"></span>
-                        <span className="absolute -left-8.75 top-7.5 z-0 h-0.5 w-8.75 bg-pink-400"></span>
+                <div className="relative ml-2 mt-7 lg:ml-5 lg:mt-10 border-l-2 border-black dark:border-gray-400 pl-8.75">
+                    {cards[resumeCard].map((card) => (
+                        <div key={card.id} className="relative mb-2 md:mb-4">
+                            <span
+                                className="absolute -left-10.5 top-6.25 z-10 h-3 w-3 rounded-full border-[3px] border-white bg-pink-500 ring-2 ring-pink-500 transition-all duration-300"></span>
+                            <span className="absolute -left-8.75 top-7.5 z-0 h-0.5 w-8.75 bg-pink-400"></span>
 
-                        <div
-                            className="relative rounded-xl bg-linear-to-r from-pink-400 to-pink-200 p-4 lg:p-7.5 text-white shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] shadow-lg shadow-pink-500/25">
-                            <div className="flex flex-wrap items-center justify-between gap-2">
-                                <h3 className="text-base lg:text-xl font-bold">Networking and Computer Engineering</h3>
-                                <span className="rounded bg-pink-300 px-2.5 py-1 text-xs font-semibold">89,9</span>
+                            {/* bagian teks */}
+                            <div
+                                className="relative rounded-xl bg-pink-300 p-2.5 lg:p-7.5 shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] shadow-lg shadow-pink-500/25">
+                                <div className="flex flex-nowrap items-center justify-between gap-1.5 mb-1.5">
+                                    <h3 className="text-xs lg:text-xl font-bold">{card.name}</h3>
+                                    <span className="rounded bg-white px-2 py-0.5 text-bawah-xs md:text-sm font-semibold">{card.nilai}</span>
+                                </div>
+                                <p className="mt-1 text-bawah-xs md:text-sm">{card.tempat}</p>
+                                <p className="mt-2 text-bawah-xs leading-relaxed md:text-xs">{card.penjelasan}</p>
                             </div>
-                            <p className="mt-1 text-sm text-white/80">SMK Negeri 1 Mondokan (2025 - 2028)</p>
-                            <p className="mt-4 text-sm leading-relaxed text-white/90">
-                                IT background specializing in network infrastructure development, computer systems
-                                design, and performance optimization.
-                            </p>
                         </div>
-                    </div>
-
-                    {/* Item 2 */}
-                    <div className="relative mb-7.5">
-                        <span
-                            className="absolute -left-10.5 top-6.25 z-10 h-3 w-3 rounded-full border-[3px] border-white bg-pink-500 ring-2 ring-pink-500 transition-all duration-300"></span>
-                        <span className="absolute -left-8.75 top-7.5 z-0 h-0.5 w-8.75 bg-pink-400"></span>
-
-                        <div
-                            className="relative rounded-xl p-4 lg:p-7.5 text-black bg-[#ECF0F3] shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] shadow-lg shadow-pink-500/25">
-                            <div className="flex flex-wrap items-center justify-between gap-2">
-                                <h3 className="text-base lg:text-xl font-bold">Frontend & Web Developer</h3>
-                                <span className="rounded bg-pink-100 px-2.5 py-1 text-xs font-semibold text-pink-500">80,5</span>
-                            </div>
-                            <p className="mt-1 text-sm text-black">SMK Negeri 1 Mondokan (2026 - Now)</p>
-                            <p className="mt-4 text-sm leading-relaxed text-black">IT background with a focus on frontend development, web architecture, responsive design, and user-centered experiences.</p>
-                        </div>
-                    </div>
+                    ))}
                 </div>
             )}
+
             {resumeCard === 'cardSkills' && (
                 <div id="cardSkills" className="mt-7 px-1.5 md:px-0 lg:mt-10 w-full grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14">
                     {/* CARD SKILL DEV */}
                         <div className="block w-full">
-                            <p className="text-md mb-3 text-pink-400 tracking-wider">FEATURE</p>
-                            <h3 className="text-2xl md:text-3xl lg:text-4xl font-bold dark:text-white">Development Skills
+                            <p className="text-base mb-3 text-pink-400 tracking-wider">FEATURE</p>
+                            <h3 className="text-2xl md:text-2xl lg:text-3xl font-bold dark:text-white">Development Skills
                             </h3>
                             <div>
                                 <ul
@@ -126,8 +153,8 @@ export default function Resume() {
 
                         {/* CARD SKILL NETWORK */}
                         <div className="block w-full">
-                            <p className="text-md mb-3 text-pink-400 tracking-wider">FEATURE</p>
-                            <h3 className="text-2xl md:text-3xl lg:text-4xl font-bold dark:text-white">Administrator Skills
+                            <p className="text-base mb-3 text-pink-400 tracking-wider">FEATURE</p>
+                            <h3 className="text-2xl md:text-2xl lg:text-3xl font-bold dark:text-white">Administrator Skills
                             </h3>
                             <div>
                                 <ul
@@ -182,103 +209,28 @@ export default function Resume() {
                         </div>
                 </div>
             )}
+
+            {/* Card certification */}
             {resumeCard === 'cardCertification' && (
-                <div id="cardCertification" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-10 mb-7 px-2 lg:mt-10 lg:gap-8">
-                    <div
-                        className="p-4 flex flex-col hover:scale-103 scale-100 transition-all duration-150 shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] dark:shadow-lg dark:shadow-white/15 rounded-2xl md:rounded-3xl lg:rounded-4xl h-full">
-                        <img src="/certifications/js2.png" alt="Web Profile" className="rounded-2xl w-full h-[55%] object-cover"/>
-                        <ul className="dark:text-white px-4 py-5 flex flex-col gap-2.5">
-                            <li className="tracking-wide font-semibold text-md md:text-lg">JavaScript Essentials 2</li>
-                            <li className="dark:text-white text-gray-500 text-base md:text-md">by Cisco Networking Academy in collaboration with the JS Institute.</li>
-                            <li>
-                                <a href="https://www.linkedin.com/in/lutfiyahramadhani/overlay/Certifications/1309786423/treasury/?profileId=ACoAAGfumfMB4mHWK-d9gd5wkwcYhvOpKrNLw4U" className="absolute bottom-4 right-6">
-                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokWidth="1.5" stroke="currentColor" class="size-5 md:size-6">
-                                        <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
-                                    </svg>
-                                </a>
-                            </li>
-                        </ul>
-                    </div>   
+                <div className="flex overflow-x-auto snap-x snap-mandatory items-stretch md:grid md:grid-cols-3 md:overflow-visible gap-3 md:gap-5 mt-6 pb-4 px-0 md:px-2 lg:mt-10">
+                    {cards[resumeCard].map((cardcert) => (
+                        <div key={cardcert.id} className="w-[72%] md:w-full snap-start shrink-0 flex flex-col  justify-between p-2 md:p-4 rounded-2xl bg-white shadow-md">
+                            <img src={cardcert.image} 
+                                alt={cardcert.name} 
+                                className="rounded-lg md:rounded-2xl border border-slate-300 p-1 w-full h-32 md:h-44 object-top object-cover"/>
 
-                    <div
-                        className="p-4 flex flex-col hover:scale-103 scale-100 transition-all duration-150 shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] dark:shadow-lg dark:shadow-white/15 rounded-2xl md:rounded-3xl lg:rounded-4xl h-full">
-                        <img src="/certifications/linux.png" alt="Web Profile" className="rounded-2xl w-full h-[55%] object-cover"/>
-                        <ul className="dark:text-white px-4 py-5 flex flex-col gap-2.5">
-                            <li className="tracking-wide font-semibold  text-md md:text-lg">Linux Fundamentals</li>
-                            <li className="dark:text-white text-gray-500 text-base md:text-md">by Aguna Course.</li>
-                            <li>
-                                <a href="#" className="absolute bottom-4 right-6">
-                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokWidth="1.5" stroke="currentColor" class="size-5 md:size-6">
-                                        <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
-                                    </svg>
-                                </a>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <div
-                        className="p-4 flex flex-col hover:scale-103 scale-100 transition-all duration-150 shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] dark:shadow-lg dark:shadow-white/15 rounded-2xl md:rounded-3xl lg:rounded-4xl h-full">
-                        <img src="/certifications/js1.png" alt="Web Profile" className="rounded-2xl w-full h-[55%] object-cover"/>
-                        <ul className="dark:text-white px-4 py-5 flex flex-col gap-2.5">
-                            <li className="tracking-wide font-semibold text-md md:text-lg">JavaScript Essentials 1</li>
-                            <li className="dark:text-white text-gray-500  text-md md:text-lg">by Cisco Networking Academy in collaboration with the JS Institute.</li>
-                            <li>
-                                <a href="https://www.linkedin.com/in/lutfiyahramadhani/overlay/Certifications/1263446907/treasury/?profileId=ACoAAGfumfMB4mHWK-d9gd5wkwcYhvOpKrNLw4U" className="absolute bottom-4 right-6">
-                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokWidth="1.5" stroke="currentColor" class="size-5 md:size-6">
-                                        <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
-                                    </svg>
-                                </a>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <div
-                        className="p-4 flex flex-col hover:scale-103 scale-100 transition-all duration-150 shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] dark:shadow-lg dark:shadow-white/15 rounded-2xl md:rounded-3xl lg:rounded-4xl h-full">
-                        <img src="/certifications/pythonDicoding.png" alt="Web Profile" className="rounded-2xl w-full h-[55%] object-cover"/>
-                        <ul className="dark:text-white px-4 py-5 flex flex-col gap-2.5">
-                            <li className="tracking-wide font-semibold  text-md md:text-lg">Start Progamming with Python</li>
-                            <li className="dark:text-white text-gray-500 text-base md:text-md">by Dicoding Indonesia.</li>
-                            <li>
-                                <a href="#" className="absolute bottom-4 right-6">
-                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokWidth="1.5" stroke="currentColor" class="size-5 md:size-6">
-                                        <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
-                                    </svg>
-                                </a>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <div
-                        className="p-4 flex flex-col hover:scale-103 scale-100 transition-all duration-150 shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] dark:shadow-lg dark:shadow-white/15 rounded-2xl md:rounded-3xl lg:rounded-4xl h-full">
-                        <img src="/certifications/python.png" alt="Web Profile" className="rounded-2xl w-full h-[55%] object-cover"/>
-                        <ul className="dark:text-white px-4 py-5 flex flex-col gap-2.5">
-                            <li className="tracking-wide font-semibold text-md md:text-lg">Python Essentials 1</li>
-                            <li className="dark:text-white text-gray-500 text-base md:text-md">by Cisco Networking Academy in collaboration with the Python Institute.</li>
-                            <li>
-                                <a href="https://www.linkedin.com/in/lutfiyahramadhani/overlay/Certifications/840218136/treasury/?profileId=ACoAAGfumfMB4mHWK-d9gd5wkwcYhvOpKrNLw4U" className="absolute bottom-4 right-6">
-                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokWidth="1.5" stroke="currentColor" class="size-5 md:size-6">
-                                        <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
-                                    </svg>
-                                </a>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <div
-                        className="p-4 flex flex-col hover:scale-103 scale-100 transition-all duration-150 shadow-[-10px_-10px_20px_#FFFFFF,10px_10px_20px_#D1D9E6] dark:shadow-lg dark:shadow-white/15 rounded-2xl md:rounded-3xl lg:rounded-4xl h-full">
-                        <img src="/certifications/aiAsean.png" alt="Web Profile" className="rounded-2xl w-full h-[55%] object-cover"/>
-                        <ul className="dark:text-white px-4 py-5 flex flex-col gap-2.5">
-                            <li className="tracking-wide font-semibold text-md md:text-lg">AI Learning</li>
-                            <li className="dark:text-white text-gray-500 text-base md:text-md">by ASEAN Fundation.</li>
-                            <li>
-                                <a href="#" className="absolute bottom-4 right-6">
-                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokWidth="1.5" stroke="currentColor" class="size-5 md:size-6">
-                                        <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
-                                    </svg>
-                                </a>
-                            </li>
-                        </ul>
-                    </div>    
+                            {/* bagian teks */}
+                            <ul className="px-2 pt-3 md:px-4 md:py-5 flex flex-1 flex-col gap-0.5 md:gap-2">
+                                <li className="tracking-wide font-semibold text-sm md:text-lg">{cardcert.name}</li>
+                                <li className="text-gray-500 mb-1.5 text-bawah-xs md:text-sm">{cardcert.by}</li>
+                                <li className="self-end pt-2 mt-auto">
+                                    <a href="https://www.linkedin.com/in/lutfiyahramadhani/overlay/Certifications/1309786423/treasury/?profileId=ACoAAGfumfMB4mHWK-d9gd5wkwcYhvOpKrNLw4U">
+                                        <SquareArrowUpRightExit className="w-4 h-4 md:w-5 md:h-5 shrink-0" />
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    ))}
                 </div>
             )}
         </section>

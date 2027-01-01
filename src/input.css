@@ -1,5 +1,10 @@
 @import "tailwindcss";
 
+@theme {
+    --text-bawah-xs: 11px;
+    --text-extra-xs: 10.5px;
+}
+
 @custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
 /* Dukungan khusus untuk browser Firefox (aturan CSS standar) */
